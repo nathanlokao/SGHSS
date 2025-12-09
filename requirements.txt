@@ -1,0 +1,7 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+SQLAlchemy==1.4.48
+mysql-connector-python==8.1.0
+python-jose==3.3.0
+passlib==1.7.4
+pydantic==1.10.7
